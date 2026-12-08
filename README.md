@@ -62,3 +62,39 @@ Bug reports, clear documentation improvements, and beginner-friendly feature sug
 ## License
 
 MIT. See [LICENSE](LICENSE).
+Example Usage
+
+Run the program using:
+
+py main.py ATGCGTAC
+
+Sample Output
+
+Sequence:           ATGCGTAC
+Length:              8
+GC content:          50.00%
+Reverse complement: GTACGCAT
+RNA transcript:      AUGCGUAC
+
+Testing
+
+Run the unit tests using:
+
+py -m unittest discover -s tests -v
+
+The project currently includes five unit tests covering DNA validation, GC content, reverse complement, transcription, and input normalization.
+
+All five tests have passed in local testing.
+
+Future Improvements
+
+- FASTA file support
+- Protein sequence translation
+- Multiple sequence analysis
+- Additional DNA statistics
+
+Learning Objectives
+
+This project introduces Python programming, DNA sequence analysis, computational biology, and basic bioinformatics concepts.
+
+An educational open-source project for beginners in bioinformatics.
